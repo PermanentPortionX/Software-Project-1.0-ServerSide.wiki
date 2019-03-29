@@ -1,0 +1,5 @@
+This script is used for the commenting related to a certain student. We use a switch case which takes in a choice that will decide which case is to be executed. The choice variable stores the action from the app side. The actions are;
+
+*POST_COMMENT - We will request an activity_id, even though it is auto incremental. We will need the student_username for the sake of identity, student_comment which will be the body of the content of what the student thinks of feels about the activity posted by the SRC individual. stud_anonymity will be the most vital one, as it will help people who want to voice their concerns without being known by the general public. stud_time and stud_date are the time and date of the posted comment.
+
+*READ_COMMENT - to read a comment, we will request an activity_id from the app side which will be used to get the specific comment(s) related to that activity. we use the $stmt and $args to execute the query which will get us all of those.
